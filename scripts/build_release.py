@@ -28,4 +28,12 @@ plugin_entries.extend((p,p.relative_to(root).as_posix()) for p in sorted(skill.r
 plugin_entries.extend((p,p.relative_to(root).as_posix()) for p in sorted((root/'assets').rglob('*')) if p.is_file())
 archive(dist/f'humanizer-fr-plugin-{version}.zip',plugin_entries)
 archive(dist/f'humanizer-fr-skill-{skill_version}.zip',[(p,p.relative_to(skill).as_posix()) for p in sorted(skill.rglob('*')) if p.is_file() and 'agents' not in p.relative_to(skill).parts])
-print(f'Validated plugin {version}, skill {skill_version}; archives written to {dist}')
+FORBIDDEN=('hooks/','scripts/','.claude-plugin/','tests/')
+for archive_path in (dist/f'humanizer-fr-plugin-{version}.zip',dist/f'humanizer-fr-skill-{skill_version}.zip'):
+    with zipfile.ZipFile(archive_path) as z:
+        leaked=[n for n in z.namelist() if n.startswith(FORBIDDEN) or n.endswith('.py')]
+        assert not leaked, f'Claude Code files leaked into {archive_path.name}: {leaked}'
+claude=json.loads((root/'.claude-plugin/plugin.json').read_text(encoding='utf-8'))
+assert claude['version']==version, 'Claude Code plugin version differs'
+assert (root/'hooks/hooks.json').exists(), 'Claude Code hooks missing'
+print(f'Validated plugin {version}, skill {skill_version}; archives written to {dist}; ChatGPT archives contain no Claude Code files')

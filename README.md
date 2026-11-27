@@ -33,7 +33,34 @@ Pour construire les deux archives, depuis un clone de ce dépôt :
 python scripts/build_release.py
 ```
 
-Le script valide les copies de compatibilité, les versions et les manifestes, puis écrit dans `dist/` une archive de plugin et une archive de skill. Il n’effectue aucune publication. Ne pas importer le ZIP de tout le dépôt à la place de l’archive de plugin générée.
+Le script valide les copies de compatibilité, les versions, les manifestes et l'absence de fichiers Claude Code dans les archives ChatGPT, puis écrit dans `dist/` une archive de plugin et une archive de skill. Il n’effectue aucune publication. Ne pas importer le ZIP de tout le dépôt à la place de l’archive de plugin générée.
+
+## Claude Code : hooks (distribution séparée)
+
+Dans Claude Code, le dépôt s'installe aussi comme plugin, avec des hooks issus de la [PR #358 de blader/humanizer](https://github.com/blader/humanizer/pull/358), non fusionnée en amont au moment de l'intégration. Ils ne font pas partie du paquet ChatGPT : `scripts/build_release.py` échoue si un fichier de hook, de script ou de manifeste Claude Code entre dans une archive ChatGPT.
+
+```sh
+claude plugin marketplace add DamienDu91/humanizer
+claude plugin install humanizer-fr@humanizer-fr
+```
+
+| Texte | Hook | Effet |
+|---|---|---|
+| Fichiers de prose (`.md`, `.mdx`, `.markdown`, `.txt`, `.rst`, `.adoc`) | PreToolUse sur Write, Edit, MultiEdit | l'écriture est bloquée jusqu'à réécriture |
+| Réponses du chat | Stop | la réponse est renvoyée pour réécriture, une seule fois |
+| Règles et pensée | SessionStart, UserPromptSubmit, Stop | les règles sont injectées ; les tells de la pensée stockée sont signalés au prompt suivant |
+
+`HUMANIZER_HOOK=off` désactive tout. Sans `python3` dans le PATH, les hooks laissent passer le texte.
+
+**Scoreur français.** `scripts/humanizer-lint.py` score aussi le français (règles FR1 à FR5, FR12 à FR18, FR22 à FR29 du skill). Le tiret d'incise (deux tirets autour d'un segment) n'est pas compté ; un tiret isolé servant de connecteur, ou plus de deux incises dans un paragraphe, l'est. Les citations entre « » et les mots cités après « tels que » sont ignorés.
+
+**Limites à connaître.**
+- Les poids français sont un jugement, sans corpus réel étiqueté. Les fixtures (`tests/fixtures-fr.json`) sont originales et fictives : 16 textes IA et 19 humains pour le réglage, puis 6 et 6 évalués une seule fois (6 sur 6 humains passent, 6 sur 7 IA détectés, après figement des poids). Deux textes IA aux signaux faibles passent, listés comme limites connues.
+- Le scoreur voit les tournures de surface. Il ne détecte ni un fait modifié ni un détail inventé : seule une relecture le fait.
+- Un terme métier courant (levier, enjeu, écosystème) pèse peu seul et compte en cumul. Un texte professionnel très chargé de ces mots peut être renvoyé en réécriture.
+- La pensée stockée est souvent absente des transcriptions ; elle peut être guidée, pas réécrite.
+
+Tests : `python3 -m unittest discover -s tests`.
 
 ## Source et publication
 

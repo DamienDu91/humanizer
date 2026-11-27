@@ -1,0 +1,63 @@
+{
+  "_note": "Fixtures originales et fictives, écrites pour ce dépôt. 'ai' et 'human' ont servi à régler les poids du scoreur français ; 'holdout_ai' et 'holdout_human' ont été écrites ensuite et évaluées une seule fois, après figement des poids. Aucun corpus réel étiqueté n'a été utilisé : ces résultats mesurent la cohérence avec les règles FR du skill, pas la détection d'auteurs IA.",
+  "_known_misses_note": "Textes IA que le scoreur ne signale pas : leurs tells sont faibles seuls dans le skill (§9 précautions empilées, §4 question-relais). Conservés pour documenter la limite ; non testés comme détectés.",
+  "ai": [
+    "Dans un monde où le digital transforme chaque secteur, il convient de souligner que notre solution innovante n'est pas seulement un outil, c'est un véritable levier de croissance. Elle accompagne les équipes dans leur transformation profonde, en renforçant ainsi leur agilité. Et c'est bien là tout l'enjeu.",
+    "Bien sûr ! Voici une version améliorée de votre texte. J'espère que cela vous aidera. N'hésitez pas à me dire si vous souhaitez que j'approfondisse un point.",
+    "Pourquoi ce projet compte-t-il autant ? Parce qu'il redéfinit les règles du jeu. Le résultat ? Une expérience fluide et intuitive, au service de l'excellence opérationnelle. Le message est clair.",
+    "Plongeons dans le sujet. Soyons honnêtes : la vraie question est de savoir comment aligner les stakeholders. Je ne dis pas que c'est simple, mais c'est là que tout se joue.",
+    "- **Agilité :** une organisation plus réactive\n- **Performance :** des résultats mesurables\n- **Innovation :** de nouveaux usages\n- **Confiance :** un lien durable avec les clients",
+    "Cette approche robuste constitue un levier clé pour accélérer la transformation. Cette approche permet de maximiser la valeur. Cette approche s'inscrit dans une logique de croissance durable et témoigne d'un engagement fort envers l'innovation.",
+    "En effet, la digitalisation est un enjeu majeur. Par ailleurs, les équipes doivent s'adapter. En outre, les outils évoluent vite. Ainsi, il importe de former chacun. De plus, la gouvernance doit suivre. Dès lors, l'avenir s'annonce prometteur.",
+    "Ce n'est pas un simple site vitrine, c'est une véritable plateforme de marque. Plus qu'un outil, c'est un partenaire. Cela ne veut pas dire qu'il faut tout changer. Cela veut dire qu'il faut repenser l'essentiel.",
+    "Au final, adresser cet enjeu fait sens. Il s'agit de délivrer de la valeur et de driver la croissance, en étant en charge de l'alignement des équipes. Un quick win pour un impact durable.",
+    "Niché au cœur de la ville, cet écrin à couper le souffle offre une expérience unique. Un savoir-faire d'exception, à la pointe de l'innovation, pour des résultats remarquables.",
+    "Les experts s'accordent à dire que cette méthode change la donne. De nombreuses études montrent qu'elle améliore la productivité. Selon les spécialistes, elle devient incontournable.",
+    "Entrons dans le vif du sujet. Le constat est simple : la confiance est la monnaie du B2B. Voilà ce qui fait toute la différence. Tout est dit.",
+    "Pas de compromis. Pas d'excuse. Pas de retour en arrière. Chaque jour compte, et la clé réside dans la régularité.",
+    "Aujourd'hui plus que jamais, la qualité des données est cruciale. Force est de constater que les entreprises sous-estiment ce paramètre déterminant. Il est important de souligner que cette dimension structurante conditionne la réussite.",
+    "Dans cet article, nous allons voir comment structurer un plan d'action. Le tableau ci-dessous présente les étapes clés. Ce document a été conçu pour vous guider pas à pas dans votre démarche.",
+    "## Une ambition claire\n\nNotre ambition est claire. Elle s'inscrit dans une dynamique plus large, qui marque un tournant pour l'ensemble de l'écosystème. En somme, c'est un moment charnière."
+  ],
+  "human": [
+    "Bonjour Nathalie, je te renvoie le plan de migration avec les deux corrections de lundi. La reprise des fiches produits est décalée au 12 décembre : l'export Akeneo a planté deux fois, on a dû tout relancer. Si tu peux valider le budget avant jeudi, on garde la date de bascule.",
+    "Le site — refait en 2024 — tourne sur Adobe Commerce. Nous avons migré le catalogue — 4 200 références — sans coupure, mais les prix B2B ont pris trois semaines de plus que prévu.",
+    "Franchement, j'ai arrêté de suivre le reporting hebdomadaire. Personne ne le lisait, et je passais deux heures par semaine à le fabriquer. Depuis, je regarde le pipeline le lundi matin, point.",
+    "Ce n'est pas 10 %, mais 15 %. J'ai refait le calcul avec les remboursements : le taux de retour est de 15 % sur les commandes de septembre.",
+    "Le pipeline CRM contient 42 leads, dont 11 ont reçu une relance cette semaine. Le reste attend le retour du commercial Allemagne.",
+    "Le traitement pourrait réduire les délais, mais nous n'avons testé que sur deux lots. Je ne conclurais pas avant d'en avoir fait cinq.",
+    "J'ai relu la fiche technique ce matin. La température de stockage est donnée à 5 °C minimum, pas 15 comme dans la version précédente. Il faut corriger l'étiquette avant l'expédition de vendredi.",
+    "Hier, on a passé une heure à chercher pourquoi le formulaire n'envoyait rien. La cause : un champ caché qui s'appelait « email » et un autre « mail ». Un seul des deux était lu par le script.",
+    "Ça m'agace un peu, je l'avoue. On avait dit qu'on ne touchait plus au gabarit après la recette, et voilà qu'il faut rouvrir le tout parce qu'un client a changé d'avis.",
+    "Réunion du 14 : Marc présente le calendrier, Sophie signale que la traduction italienne n'est pas finie. Décision : on publie la version française d'abord, l'italienne suivra la semaine d'après. Prochaine réunion jeudi à 10 h.",
+    "Nous avons choisi Magento pour une raison simple : l'équipe le connaît. Les alternatives étaient plus modernes, mais personne n'aurait pu les maintenir en interne avant l'été.",
+    "La rivière traverse le village puis se perd dans les prés. En été, il n'en reste qu'un filet que les enfants traversent à pied. Mon grand-père disait qu'elle avait changé de lit deux fois de son vivant.",
+    "En effet, le contrat prévoit un préavis de trois mois. Toutefois, une clause permet de le réduire si les deux parties sont d'accord. Je te mets le paragraphe en copie.",
+    "Je cherche un prestataire pour refaire l'onglet « Qui sommes-nous ». Budget limité, délai de trois semaines, contenu déjà rédigé. Si vous avez un nom à me conseiller, je prends.",
+    "Pour installer le plugin, copiez le dossier dans le répertoire des extensions puis redémarrez le serveur. Si le menu n'apparaît pas, vérifiez les droits de lecture sur le dossier.",
+    "Les expressions « dans un monde où » et « il convient de souligner » reviennent souvent dans les textes générés. Je les ai relevées dans trois brouillons de la semaine, sans compter les « levier clé ».",
+    "Au final, on a gardé la première maquette. Les deux autres demandaient un mois de développement chacune, et le client voulait publier avant la fin du trimestre.",
+    "Le plus dur, c'est la migration des redirections. Il y en a 1 800, dont une partie pointe vers des pages qui n'existent plus. On les traite par lots de 200, en commençant par les plus visitées.",
+    "Nous cherchons un chef de projet digital. Vous piloterez la refonte du site, de l'expression de besoin à la recette. Anglais courant exigé, déplacements ponctuels à Cannes."
+  ],
+  "holdout_ai": [
+    "Dans un paysage en constante évolution, les marques doivent plus que jamais réinventer leur approche. Ce n'est pas une option, c'est une nécessité. Cette transformation profonde ouvre la voie à une nouvelle ère de la relation client, en favorisant ainsi un engagement durable.",
+    "Excellente question ! Voici quelques pistes pour votre stratégie : renforcer votre présence, optimiser vos contenus, valoriser votre expertise. Souhaitez-vous que je détaille l'une de ces étapes ?",
+    "Voyons cela de plus près. Le vrai sujet, ce n'est pas la technologie, c'est l'humain. Au fond, tout repose sur la confiance. Une distinction essentielle. À méditer.",
+    "Cette solution innovante offre une expérience unique à tous les utilisateurs. Elle se positionne comme un partenaire incontournable, à la pointe de l'innovation, et constitue un levier stratégique pour l'ensemble de l'écosystème.",
+    "Il est important de souligner que la gestion du changement est un enjeu crucial. Il convient de noter que les équipes doivent être embarquées. Force est de constater que peu d'entreprises y parviennent pleinement.",
+    "Attention, cela ne veut pas dire que le SEO est mort. Certains diront que l'IA change tout, mais on pourrait penser que les fondamentaux restent. Entendons-nous bien : la qualité prime."
+  ],
+  "holdout_human": [
+    "Salut Marc, juste pour dire que j'ai bien reçu les maquettes. Deux remarques : le bandeau rouge est trop lourd sur mobile, et le bouton « Commander » passe sous le pied de page. Rien de bloquant, on en reparle jeudi ?",
+    "Cette semaine, trois tickets sur le même problème : l'import des images échoue quand le nom du fichier contient une apostrophe. J'ai posé un correctif provisoire — il remplace l'apostrophe par un tiret — en attendant que l'éditeur corrige.",
+    "Je n'aime pas le mot « synergie », je l'avoue, mais ici il décrit exactement ce qui s'est passé : les deux équipes se sont partagé les mêmes données et ont arrêté de se contredire en réunion.",
+    "Résultats du test A/B : la variante B convertit à 3,4 %, la A à 2,9 %. L'écart n'est pas significatif sur deux semaines. On prolonge jusqu'à fin décembre avant de décider.",
+    "Il fait gris, le train a vingt minutes de retard, et pourtant je suis de bonne humeur. Peut-être parce que j'ai enfin fini ce dossier. Ou à cause du café de la gare, qui est meilleur qu'il n'en a l'air.",
+    "Le règlement impose un délai de rétractation de quatorze jours. Il convient de le mentionner dans les conditions générales, ce que nous ferons dès la prochaine mise à jour du site."
+  ],
+  "known_misses_ai": [
+    "Il semblerait que cette option puisse potentiellement permettre, dans une certaine mesure, de réduire les délais. Il n'est pas impossible que le résultat soit éventuellement positif, mais cela reste à confirmer.",
+    "Pourquoi tant d'échecs ? Parce que les objectifs sont flous. La solution ? Un cadre clair. Le bénéfice ? Une organisation alignée, agile et performante."
+  ]
+}

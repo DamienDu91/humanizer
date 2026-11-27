@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanizer-fr",
+  "owner": { "name": "Damien Duguet", "url": "https://damienduguet.com" },
+  "description": "Install Humanizer FR as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "humanizer-fr",
+      "source": "./",
+      "description": "Skill and hooks that remove AI writing patterns from French and English prose without changing what it says.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "humanize", "french", "style"]
+    }
+  ]
+}

@@ -5,8 +5,11 @@
 - Rebase sur blader/humanizer 4.0.0 (main au commit a32f244, 27/11/2026). Les 18 règles françaises et les 26 catégories générales restent identiques.
 - Repris de l'amont : texte informel non sur-édité (un seul tell ne suffit pas, hors résidu de chatbot) ; clôture « Au final / En somme » qui répète un verdict ; « la partie » comme mise en scène (équivalents français ajoutés à FR4, sans source amont) ; notes adressées à « l'IA » traitées comme matière ; « -ing riders » renommé « shallow -ing phrases » ; formule simple de réponse et salutations antérieures aux chatbots ; texte antérieur au 30 novembre 2022 non écrit par IA ; réserve sur la variabilité des signaux selon le modèle (El Attar et al., arXiv:2606.04177).
 - Non repris : la règle 4.0.0 qui autorise à ajouter un détail « que l'on sait vrai », et les exemples After amont qui ajoutent des faits absents du Before (largeur de la rivière Haolai, interview inventée). La règle anti-invention de ce fork et le test FR-05 priment.
-- Non repris : les hooks de la PR amont #358 (Claude Code uniquement, non fusionnée, scoreur calibré sur l'anglais). Voir README amont avant toute adoption.
 - Ajout de trois cas de test (INF-01, FR-07, FR-08), non encore exécutés.
+- Fusion contrôlée de `chatgpt/pre-delivery-review-20261127` (42832e6) : revue éditoriale avant livraison, bloc `extensions` du manifeste `.codex-plugin` et cas de test ChatGPT conservés. Le skill passe en 4.0.0-fr-chatgpt.3 ; le plugin reste en 3.2.0 (la 3.1.4 de ChatGPT est dépassée par la 3.2.0).
+- Hooks Claude Code issus de la PR amont #358 (non fusionnée en amont), en distribution séparée : `hooks/hooks.json`, `scripts/humanizer-hook.py`, `.claude-plugin/`. Aucun hook dans le paquet ChatGPT, vérifié par `build_release.py` et par les tests.
+- Scoreur français ajouté à `scripts/humanizer-lint.py` (FR1 à FR5, FR12 à FR18, FR22 à FR29), incises tolérées, règles injectées adaptées au français. Fixtures originales dans `tests/fixtures-fr.json` ; poids non entraînés sur un corpus réel.
+- Tests : 36, dont les 15 tests de la PR (anglais, tous conservés) et 21 tests français et d’isolation du paquet.
 - Aucune publication ChatGPT n'est revendiquée ; le paquet 3.2.0 doit être réimporté puis réexporté pour comparaison.
 
 ## Plugin 3.1.3 / skill 3.1.0-fr-chatgpt.2

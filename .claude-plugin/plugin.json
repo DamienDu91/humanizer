@@ -1,0 +1,11 @@
+{
+  "name": "humanizer-fr",
+  "description": "Humanizer FR for Claude Code: skill plus hooks that send AI-sounding French or English prose back for a rewrite.",
+  "version": "3.2.0",
+  "author": { "name": "Damien Duguet", "url": "https://damienduguet.com" },
+  "homepage": "https://github.com/DamienDu91/humanizer",
+  "repository": "https://github.com/DamienDu91/humanizer",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "french", "style"],
+  "skills": ["./skills/humanizer-fr"]
+}

@@ -6,9 +6,9 @@ Réécrit ou relit les textes français et anglais en préservant le sens, les f
 
 | Composant | Version |
 |---|---|
-| Paquet du plugin préparé pour publication | 3.1.3 |
-| Skill Humanizer FR | 3.1.0-fr-chatgpt.2 |
-| Base amont | blader/humanizer 3.1.0, adaptations sélectives de 4.0.0 |
+| Paquet du plugin préparé pour publication | 3.2.0 |
+| Skill Humanizer FR | 4.0.0-fr-chatgpt.1 |
+| Base amont | blader/humanizer 4.0.0 (main au commit a32f244), sans la règle d’ajout de détails |
 
 Ce dépôt public reprend désormais la source de l’adaptation Humanizer FR. L’ancien contenu 2.1.1 reste consultable dans l’historique Git, notamment au commit `c78047bd4300e5a995d37ae8c7684aa2d53326cd`.
 
@@ -45,9 +45,9 @@ Le champ `homepage` pointe vers le [site de Damien Duguet](https://damienduguet.
 
 ## Vérifications
 
-Les neuf cas du kit sont dans `tests/test-cases.jsonl`. Ils ont été évalués localement par un agent distinct, avec quatre cas complémentaires portant sur la voix, la causalité, les références et un extrait tronqué. Le document synthétique utilisé comportait 30 sections et 12 tableaux ; les données protégées ont été conservées. Le validateur de skill et les contrôles structurels passent.
+Les douze cas du kit sont dans `tests/test-cases.jsonl`. Les neuf premiers ont été évalués localement par un agent distinct, avec quatre cas complémentaires portant sur la voix, la causalité, les références et un extrait tronqué. Le document synthétique utilisé comportait 30 sections et 12 tableaux ; les données protégées ont été conservées. Le validateur de skill et les contrôles structurels passent.
 
-Ces résultats ne constituent pas une batterie automatisée d’appels à un modèle ni des essais dans les runtimes ChatGPT ou Claude. Un essai par cas ne garantit pas une résistance générale aux injections. Le document de test tenait dans le contexte. Les 18 règles françaises et les 26 catégories ont été comparées à la base et conservées intégralement.
+Les trois cas ajoutés en 4.0.0-fr-chatgpt.1 (INF-01, FR-07, FR-08) n’ont pas encore été exécutés. Ces résultats ne constituent pas une batterie automatisée d’appels à un modèle ni des essais dans les runtimes ChatGPT ou Claude. Un essai par cas ne garantit pas une résistance générale aux injections. Le document de test tenait dans le contexte. Les 18 règles françaises et les 26 catégories ont été comparées à la base et conservées intégralement.
 
 ## Attribution et licence
 

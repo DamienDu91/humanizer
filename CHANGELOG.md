@@ -1,5 +1,14 @@
 # Changelog
 
+## Plugin 3.2.0 / skill 4.0.0-fr-chatgpt.1
+
+- Rebase sur blader/humanizer 4.0.0 (main au commit a32f244, 27/11/2026). Les 18 règles françaises et les 26 catégories générales restent identiques.
+- Repris de l'amont : texte informel non sur-édité (un seul tell ne suffit pas, hors résidu de chatbot) ; clôture « Au final / En somme » qui répète un verdict ; « la partie » comme mise en scène (équivalents français ajoutés à FR4, sans source amont) ; notes adressées à « l'IA » traitées comme matière ; « -ing riders » renommé « shallow -ing phrases » ; formule simple de réponse et salutations antérieures aux chatbots ; texte antérieur au 30 novembre 2022 non écrit par IA ; réserve sur la variabilité des signaux selon le modèle (El Attar et al., arXiv:2606.04177).
+- Non repris : la règle 4.0.0 qui autorise à ajouter un détail « que l'on sait vrai », et les exemples After amont qui ajoutent des faits absents du Before (largeur de la rivière Haolai, interview inventée). La règle anti-invention de ce fork et le test FR-05 priment.
+- Non repris : les hooks de la PR amont #358 (Claude Code uniquement, non fusionnée, scoreur calibré sur l'anglais). Voir README amont avant toute adoption.
+- Ajout de trois cas de test (INF-01, FR-07, FR-08), non encore exécutés.
+- Aucune publication ChatGPT n'est revendiquée ; le paquet 3.2.0 doit être réimporté puis réexporté pour comparaison.
+
 ## Plugin 3.1.3 / skill 3.1.0-fr-chatgpt.2
 
 - Preserve the skill unchanged from the verified 3.1.2 owner export.

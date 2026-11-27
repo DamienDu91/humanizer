@@ -14,8 +14,24 @@
     "logo": "assets/humanizer-fr.png",
     "composerIcon": "assets/humanizer-fr.png"
   },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "prompts": [
+          "Reformule ce texte professionnel en français sans changer les faits, les chiffres ni mon ton.",
+          "Relis ce document intégralement par segments et indique les sections couvertes avant de le réécrire.",
+          "Rends ce message plus naturel en conservant les termes métiers utiles."
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Adds an automatic contextual pre-delivery editorial self-review when the skill is active. Preserves French rules, factual fidelity, document coverage and trust boundaries. No native ChatGPT hooks."
+      }
+    }
+  },
   "name": "humanizer-fr",
-  "version": "3.1.3",
+  "version": "3.1.4",
   "description": "Humanize French and English prose by removing recurring AI-writing patterns while preserving meaning, facts, voice, and source constraints.",
   "author": {
     "name": "Adapted from blader/humanizer for ChatGPT"

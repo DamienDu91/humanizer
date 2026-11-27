@@ -43,7 +43,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Preserves the French rules and factual fidelity safeguards. Adds French visual branding, publisher website, support, privacy policy and terms for public distribution."
+        "release_notes": "Rebase on Humanizer 4.0.0 with the French rules and the no-invention rule preserved. Adds an automatic contextual pre-delivery editorial self-review when the skill is active. No native ChatGPT hooks. Claude Code hooks ship separately and are not part of this package."
       }
     }
   }

@@ -14,6 +14,22 @@
     "logo": "assets/humanizer-fr.png",
     "composerIcon": "assets/humanizer-fr.png"
   },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "prompts": [
+          "Reformule ce texte professionnel en français sans changer les faits, les chiffres ni mon ton.",
+          "Relis ce document intégralement par segments et indique les sections couvertes avant de le réécrire.",
+          "Rends ce message plus naturel en conservant les termes métiers utiles."
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Rebase on Humanizer 4.0.0 with the French rules and the no-invention rule preserved. Adds an automatic contextual pre-delivery editorial self-review when the skill is active. No native ChatGPT hooks. Claude Code hooks ship separately and are not part of this package."
+      }
+    }
+  },
   "name": "humanizer-fr",
   "version": "3.2.0",
   "description": "Humanize French and English prose by removing recurring AI-writing patterns while preserving meaning, facts, voice, and source constraints.",
